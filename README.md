@@ -1,16 +1,29 @@
-# Employee Data Cleaning (Excel)
 
-Practice project using a sample employee dataset.
+# Excel Data Cleaning Project
 
-- Removed a duplicate record (12 rows to 11)
-- Standardised names, departments and cities
-- Highlighted a missing salary value
-- Sorted by Employee ID and filtered IT employees
+## Project Overview
+This is my  Data Analyst Challenge mini project.
+The objective was to clean and organize a messy employee dataset using Microsoft Excel.
 
-Tool: Microsoft Excel
+## Tasks Performed
+- Identified and removed duplicate records.
+- Standardized employee names and departments.
+- Corrected inconsistent city names.
+- Handled missing values.
+- Sorted and filtered employee records.
+- Verified the final cleaned dataset.
 
-## Before cleaning
-![Before cleaning](before.png)
+## Tools Used
+- Microsoft Excel
 
-## After cleaning
-![After cleaning](after.png)
+## Project Files
+- Before Screenshots
+- After Screenshots
+
+## Learning Outcomes
+- Practical experience in data cleaning.
+- Improved Excel skills.
+- Understanding data quality and consistency.
+
+## Author
+Aspiring Data Analyst
